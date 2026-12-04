@@ -1,0 +1,183 @@
+{
+  "total_resistors": 1,
+  "total_bands": 4,
+  "value_counts": {
+    "220": 1
+  },
+  "colour_counts": {
+    "orange": 2,
+    "brown": 1,
+    "gold": 1
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        161,
+        217,
+        466,
+        388
+      ],
+      "value_class": "220",
+      "value_confidence": 0.517,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "orange",
+          "confidence": 0.8686,
+          "bbox": [
+            217,
+            212,
+            238,
+            388
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              1.0,
+              165.0,
+              237.0
+            ],
+            "median_lab": [
+              146.0,
+              185.0,
+              161.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.8735,
+          "bbox": [
+            259,
+            224,
+            281,
+            377
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              2.0,
+              187.0,
+              243.0
+            ],
+            "median_lab": [
+              140.0,
+              194.0,
+              167.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.7683,
+          "bbox": [
+            307,
+            227,
+            327,
+            376
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              6.0,
+              116.0,
+              154.0
+            ],
+            "median_lab": [
+              119.0,
+              150.0,
+              145.0
+            ]
+          }
+        },
+        {
+          "colour": "gold",
+          "confidence": 0.8802,
+          "bbox": [
+            374,
+            229,
+            397,
+            374
+          ],
+          "colour_audit": {
+            "cv_colour": "yellow",
+            "status": "uncertain",
+            "median_hsv": [
+              23.0,
+              60.0,
+              243.0
+            ],
+            "median_lab": [
+              235.0,
+              126.0,
+              151.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "orange": 2,
+        "brown": 1,
+        "gold": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 330.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "orange",
+            "orange",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 330.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "orange",
+              "orange",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 2.3367
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 284.37,
+    "total": 1082.39
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/220-ohm-resistor_35_jpg.rf.b847f5fe2a1a267c399138962d9b53e9.jpg"
+}

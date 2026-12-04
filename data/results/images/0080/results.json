@@ -1,0 +1,21 @@
+{
+  "total_resistors": 0,
+  "total_bands": 0,
+  "value_counts": {},
+  "colour_counts": {},
+  "resistors": [],
+  "timing_ms": {
+    "resistors": 505.2,
+    "total": 1092.82
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 0,
+    "resistor_boxes_kept": 0,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/resistor37_jpeg.rf.b28dc2f54f71e832f1271c291f6f4061.jpg"
+}

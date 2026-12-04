@@ -1,0 +1,183 @@
+{
+  "total_resistors": 1,
+  "total_bands": 4,
+  "value_counts": {
+    "330": 1
+  },
+  "colour_counts": {
+    "gold": 1,
+    "brown": 1,
+    "orange": 2
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        287,
+        185,
+        363,
+        449
+      ],
+      "value_class": "330",
+      "value_confidence": 0.5812,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "gold",
+          "confidence": 0.63,
+          "bbox": [
+            278,
+            220,
+            347,
+            240
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              16.0,
+              121.0,
+              169.0
+            ],
+            "median_lab": [
+              151.0,
+              136.0,
+              157.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.8998,
+          "bbox": [
+            291,
+            293,
+            351,
+            311
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              8.0,
+              167.0,
+              138.0
+            ],
+            "median_lab": [
+              96.0,
+              154.0,
+              154.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.6699,
+          "bbox": [
+            299,
+            345,
+            357,
+            360
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              1.0,
+              197.0,
+              190.0
+            ],
+            "median_lab": [
+              111.0,
+              182.0,
+              164.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.7294,
+          "bbox": [
+            298,
+            385,
+            366,
+            405
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              1.0,
+              196.0,
+              185.0
+            ],
+            "median_lab": [
+              108.0,
+              183.0,
+              164.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "gold": 1,
+        "brown": 1,
+        "orange": 2
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 330.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "orange",
+            "orange",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 330.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "orange",
+              "orange",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": true,
+      "value_consistency": "match",
+      "selected_method": "global",
+      "baseline_band_count": 5,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": 0.7988,
+        "global": 2.1752
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 338.09,
+    "total": 1160.31
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/220-ohm-resistor_32_jpg.rf.04b325d2f35129054b3b090fedd41c75.jpg"
+}

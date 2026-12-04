@@ -1,0 +1,21 @@
+{
+  "total_resistors": 0,
+  "total_bands": 0,
+  "value_counts": {},
+  "colour_counts": {},
+  "resistors": [],
+  "timing_ms": {
+    "resistors": 293.84,
+    "total": 818.3
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 0,
+    "resistor_boxes_kept": 0,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/330-ohm-resistor_157_jpg.rf.75f5f1ab0945dac8ac4c55bc8fd89f75.jpg"
+}

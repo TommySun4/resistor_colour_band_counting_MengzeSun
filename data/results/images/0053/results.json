@@ -1,0 +1,54 @@
+{
+  "total_resistors": 1,
+  "total_bands": 0,
+  "value_counts": {
+    "1k": 1
+  },
+  "colour_counts": {},
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        89,
+        231,
+        328,
+        472
+      ],
+      "value_class": "1k",
+      "value_confidence": 0.4771,
+      "band_count": 0,
+      "bands": [],
+      "colour_counts": {},
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "crop_original",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 0,
+      "overlap_bands_after": 0,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": -2.0
+      },
+      "warnings": []
+    }
+  ],
+  "timing_ms": {
+    "resistors": 330.62,
+    "total": 1538.09
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/5mm-light-dependent-resistor-ldr-sensor-820_webp.rf.ceec44fee179af2bfa137506ab014d8f.jpg"
+}

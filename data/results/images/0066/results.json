@@ -1,0 +1,110 @@
+{
+  "total_resistors": 1,
+  "total_bands": 2,
+  "value_counts": {
+    "1k": 1
+  },
+  "colour_counts": {
+    "brown": 2
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        271,
+        298,
+        335,
+        342
+      ],
+      "value_class": "1k",
+      "value_confidence": 0.4024,
+      "band_count": 2,
+      "bands": [
+        {
+          "colour": "brown",
+          "confidence": 0.6774,
+          "bbox": [
+            277,
+            299,
+            289,
+            327
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              10.0,
+              164.0,
+              144.0
+            ],
+            "median_lab": [
+              110.0,
+              150.0,
+              158.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.4242,
+          "bbox": [
+            290,
+            305,
+            301,
+            328
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              10.0,
+              150.0,
+              118.5
+            ],
+            "median_lab": [
+              92.0,
+              146.0,
+              149.5
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "brown": 2
+      },
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 2,
+      "overlap_bands_after": 2,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "crop_rotated": -2.0,
+        "global": 0.5311
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 381.41,
+    "total": 1660.26
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/resistor21_jpeg.rf.79b992d005684761b18d01f051061ec7.jpg"
+}

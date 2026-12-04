@@ -1,0 +1,183 @@
+{
+  "total_resistors": 1,
+  "total_bands": 4,
+  "value_counts": {
+    "2k": 1
+  },
+  "colour_counts": {
+    "gold": 1,
+    "brown": 1,
+    "red": 2
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        211,
+        274,
+        422,
+        342
+      ],
+      "value_class": "2k",
+      "value_confidence": 0.8388,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "gold",
+          "confidence": 0.8436,
+          "bbox": [
+            245,
+            275,
+            264,
+            345
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              18.0,
+              144.5,
+              156.0
+            ],
+            "median_lab": [
+              133.5,
+              137.0,
+              162.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.9101,
+          "bbox": [
+            288,
+            280,
+            306,
+            337
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              10.0,
+              197.5,
+              95.0
+            ],
+            "median_lab": [
+              60.0,
+              148.0,
+              155.0
+            ]
+          }
+        },
+        {
+          "colour": "red",
+          "confidence": 0.8703,
+          "bbox": [
+            327,
+            283,
+            347,
+            338
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "match",
+            "median_hsv": [
+              2.0,
+              211.5,
+              162.0
+            ],
+            "median_lab": [
+              91.0,
+              176.0,
+              162.0
+            ]
+          }
+        },
+        {
+          "colour": "red",
+          "confidence": 0.8384,
+          "bbox": [
+            372,
+            275,
+            389,
+            345
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "match",
+            "median_hsv": [
+              2.0,
+              200.0,
+              162.0
+            ],
+            "median_lab": [
+              93.0,
+              176.0,
+              160.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "gold": 1,
+        "brown": 1,
+        "red": 2
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 220.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "red",
+            "red",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 220.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "red",
+              "red",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 1,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -0.037,
+        "global": 2.3618
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 411.86,
+    "total": 1109.94
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/220-ohm-resistor_6_jpg.rf.3d7c2691914ff8e80a9b42e9aecc4ead.jpg"
+}

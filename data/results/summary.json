@@ -1,0 +1,52 @@
+{
+  "archive": "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/data/resistor.zip",
+  "source_sha256": {
+    "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/data/resistor.zip": "7784a50b10a4d219b0476c18e91ea0ad6c3dfdff3c767184141910c17dbc428b",
+    "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/models/resistor_best.pt": "b67973967e2a4a316be3d306ad9d176df0fcb32ae92864aba457d6f566b9132b",
+    "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/models/colour_band_best.pt": "920b5536e343e37c03c5215d6890a94ed47680d9e9e8f8fc182832c90c474de5",
+    "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/src/v3_main.py": "e9adc08218381d0e6461a4c1cd10bb85a016dc02807c90c9a80ce1eeb5fbec79",
+    "/Users/tommysun/PycharmProjects/resistor_colour_band_counting/src/v3_pipeline.py": "d46981a4e25de4e85f6d69ddfcc1675b69d2f1dc2004ef43b864145ed7701726"
+  },
+  "device": "cpu",
+  "options": {
+    "resistor_conf": 0.25,
+    "resistor_iou": 0.45,
+    "resistor_size": 960,
+    "band_conf": 0.1,
+    "band_iou": 0.45,
+    "band_size": 960,
+    "padding": 0.08,
+    "mode": "adaptive",
+    "rotation": "auto",
+    "include_global": true,
+    "dedup_resistors": true,
+    "strict_assignment": true,
+    "overlap_fix": false,
+    "resistor_agnostic_nms": true,
+    "switch_margin": 0.7,
+    "debug_dir": null
+  },
+  "images": 81,
+  "succeeded": 81,
+  "failed": 0,
+  "images_with_no_resistors": 4,
+  "predicted_resistors": 312,
+  "predicted_bands": 987,
+  "resistors_with_no_bands": 49,
+  "resistors_with_decoded_ohms": 170,
+  "value_classes": {
+    "2k": 54,
+    "330k": 43,
+    "1k": 167,
+    "10k": 1,
+    "330": 40,
+    "220": 7
+  },
+  "band_colours": {
+    "gold": 218,
+    "orange": 291,
+    "black": 163,
+    "brown": 282,
+    "red": 33
+  }
+}

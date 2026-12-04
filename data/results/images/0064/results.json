@@ -1,0 +1,379 @@
+{
+  "total_resistors": 3,
+  "total_bands": 9,
+  "value_counts": {
+    "330": 3
+  },
+  "colour_counts": {
+    "gold": 2,
+    "orange": 3,
+    "black": 2,
+    "brown": 2
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        407,
+        329,
+        461,
+        355
+      ],
+      "value_class": "330",
+      "value_confidence": 0.417,
+      "band_count": 2,
+      "bands": [
+        {
+          "colour": "gold",
+          "confidence": 0.3743,
+          "bbox": [
+            421,
+            331,
+            427,
+            353
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              14.0,
+              141.0,
+              175.0
+            ],
+            "median_lab": [
+              143.0,
+              143.0,
+              160.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.2164,
+          "bbox": [
+            443,
+            323,
+            448,
+            344
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              5.5,
+              153.0,
+              187.5
+            ],
+            "median_lab": [
+              123.0,
+              172.0,
+              150.5
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "gold": 1,
+        "orange": 1
+      },
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 2,
+      "overlap_bands_after": 2,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 0.1735
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    },
+    {
+      "id": 2,
+      "bbox": [
+        183,
+        398,
+        248,
+        426
+      ],
+      "value_class": "330",
+      "value_confidence": 0.3133,
+      "band_count": 5,
+      "bands": [
+        {
+          "colour": "gold",
+          "confidence": 0.3486,
+          "bbox": [
+            191,
+            401,
+            196,
+            427
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              20.0,
+              81.0,
+              246.0
+            ],
+            "median_lab": [
+              226.0,
+              130.0,
+              157.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.5733,
+          "bbox": [
+            200,
+            401,
+            205,
+            427
+          ],
+          "colour_audit": {
+            "cv_colour": "red",
+            "status": "mismatch",
+            "median_hsv": [
+              2.0,
+              138.0,
+              231.0
+            ],
+            "median_lab": [
+              158.0,
+              171.0,
+              156.0
+            ]
+          }
+        },
+        {
+          "colour": "black",
+          "confidence": 0.732,
+          "bbox": [
+            212,
+            401,
+            218,
+            425
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "mismatch",
+            "median_hsv": [
+              14.0,
+              142.0,
+              66.0
+            ],
+            "median_lab": [
+              50.0,
+              134.0,
+              141.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.1542,
+          "bbox": [
+            222,
+            400,
+            228,
+            425
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              7.0,
+              129.0,
+              161.0
+            ],
+            "median_lab": [
+              122.0,
+              153.0,
+              149.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.298,
+          "bbox": [
+            223,
+            400,
+            228,
+            425
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              6.0,
+              153.0,
+              145.0
+            ],
+            "median_lab": [
+              103.0,
+              155.0,
+              151.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "gold": 1,
+        "orange": 2,
+        "black": 1,
+        "brown": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 130000.0,
+          "tolerance_percent": 5,
+          "band_count": 5,
+          "reading_order": [
+            "brown",
+            "orange",
+            "black",
+            "orange",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 130000.0,
+            "tolerance_percent": 5,
+            "band_count": 5,
+            "reading_order": [
+              "brown",
+              "orange",
+              "black",
+              "orange",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 5,
+      "overlap_bands_after": 5,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 0.9397
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    },
+    {
+      "id": 3,
+      "bbox": [
+        205,
+        422,
+        261,
+        462
+      ],
+      "value_class": "330",
+      "value_confidence": 0.603,
+      "band_count": 2,
+      "bands": [
+        {
+          "colour": "brown",
+          "confidence": 0.3436,
+          "bbox": [
+            215,
+            436,
+            224,
+            462
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "mismatch",
+            "median_hsv": [
+              10.5,
+              137.0,
+              169.5
+            ],
+            "median_lab": [
+              131.5,
+              148.5,
+              158.0
+            ]
+          }
+        },
+        {
+          "colour": "black",
+          "confidence": 0.3885,
+          "bbox": [
+            226,
+            433,
+            235,
+            455
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "mismatch",
+            "median_hsv": [
+              18.0,
+              122.5,
+              67.5
+            ],
+            "median_lab": [
+              61.5,
+              130.0,
+              141.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "brown": 1,
+        "black": 1
+      },
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 2,
+      "overlap_bands_after": 2,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 0.2725
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 286.1,
+    "total": 1947.08
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 3,
+    "resistor_boxes_kept": 3,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/resistor16_jpeg.rf.7c8e98a2c7998b4d170fa160c9edbdb4.jpg"
+}

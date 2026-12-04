@@ -1,0 +1,21 @@
+{
+  "total_resistors": 0,
+  "total_bands": 0,
+  "value_counts": {},
+  "colour_counts": {},
+  "resistors": [],
+  "timing_ms": {
+    "resistors": 300.82,
+    "total": 951.43
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 0,
+    "resistor_boxes_kept": 0,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/resistor28_jpeg.rf.7150796aa5e6ea5b294afe5cd495f685.jpg"
+}

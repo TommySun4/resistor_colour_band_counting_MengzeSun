@@ -1,0 +1,493 @@
+{
+  "total_resistors": 3,
+  "total_bands": 12,
+  "value_counts": {
+    "330k": 3
+  },
+  "colour_counts": {
+    "orange": 6,
+    "brown": 3,
+    "gold": 3
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        450,
+        210,
+        528,
+        429
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.8519,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "orange",
+          "confidence": 0.8579,
+          "bbox": [
+            452,
+            234,
+            534,
+            254
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              14.0,
+              214.0,
+              159.0
+            ],
+            "median_lab": [
+              117.0,
+              152.0,
+              174.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.9191,
+          "bbox": [
+            458,
+            272,
+            525,
+            297
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              16.0,
+              228.0,
+              172.0
+            ],
+            "median_lab": [
+              127.0,
+              151.0,
+              181.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.8985,
+          "bbox": [
+            458,
+            314,
+            524,
+            332
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              12.0,
+              163.0,
+              101.0
+            ],
+            "median_lab": [
+              76.0,
+              143.0,
+              151.0
+            ]
+          }
+        },
+        {
+          "colour": "gold",
+          "confidence": 0.7969,
+          "bbox": [
+            473,
+            376,
+            531,
+            397
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              19.0,
+              117.0,
+              135.0
+            ],
+            "median_lab": [
+              123.0,
+              131.0,
+              153.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "orange": 2,
+        "brown": 1,
+        "gold": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 330.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "orange",
+            "orange",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 330.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "orange",
+              "orange",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 2.3654
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    },
+    {
+      "id": 2,
+      "bbox": [
+        110,
+        211,
+        187,
+        429
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.8659,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "orange",
+          "confidence": 0.8932,
+          "bbox": [
+            111,
+            233,
+            193,
+            255
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              14.0,
+              202.0,
+              161.0
+            ],
+            "median_lab": [
+              117.0,
+              152.0,
+              172.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.9239,
+          "bbox": [
+            118,
+            270,
+            183,
+            294
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              16.0,
+              231.0,
+              175.0
+            ],
+            "median_lab": [
+              132.0,
+              150.0,
+              180.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.906,
+          "bbox": [
+            116,
+            315,
+            183,
+            332
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              12.0,
+              156.5,
+              99.0
+            ],
+            "median_lab": [
+              77.0,
+              141.0,
+              149.0
+            ]
+          }
+        },
+        {
+          "colour": "gold",
+          "confidence": 0.8113,
+          "bbox": [
+            133,
+            376,
+            190,
+            397
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              19.0,
+              114.0,
+              134.0
+            ],
+            "median_lab": [
+              122.0,
+              132.0,
+              152.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "orange": 2,
+        "brown": 1,
+        "gold": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 330.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "orange",
+            "orange",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 330.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "orange",
+              "orange",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 2,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -0.0153,
+        "global": 2.387
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    },
+    {
+      "id": 3,
+      "bbox": [
+        279,
+        211,
+        358,
+        431
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.8348,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "orange",
+          "confidence": 0.8979,
+          "bbox": [
+            280,
+            233,
+            363,
+            254
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              14.0,
+              203.0,
+              161.0
+            ],
+            "median_lab": [
+              117.0,
+              151.0,
+              171.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.8865,
+          "bbox": [
+            288,
+            273,
+            355,
+            295
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              16.0,
+              231.0,
+              173.0
+            ],
+            "median_lab": [
+              128.0,
+              149.0,
+              181.0
+            ]
+          }
+        },
+        {
+          "colour": "brown",
+          "confidence": 0.9144,
+          "bbox": [
+            287,
+            314,
+            354,
+            332
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              11.0,
+              158.0,
+              102.0
+            ],
+            "median_lab": [
+              77.0,
+              143.0,
+              148.0
+            ]
+          }
+        },
+        {
+          "colour": "gold",
+          "confidence": 0.6248,
+          "bbox": [
+            302,
+            377,
+            361,
+            397
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              19.0,
+              118.0,
+              130.0
+            ],
+            "median_lab": [
+              119.0,
+              132.0,
+              152.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "orange": 2,
+        "brown": 1,
+        "gold": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 330.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "orange",
+            "orange",
+            "brown",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 330.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "orange",
+              "orange",
+              "brown",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": false,
+      "value_consistency": "mismatch",
+      "selected_method": "global",
+      "baseline_band_count": 1,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -0.1111,
+        "global": 2.3133
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 340.29,
+    "total": 1523.3
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 3,
+    "resistor_boxes_kept": 3,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/330-ohm-resistor_1_jpg.rf.b316e671726ea41aa35c539ebfcf91d5.jpg"
+}

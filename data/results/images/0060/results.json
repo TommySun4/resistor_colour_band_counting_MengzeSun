@@ -1,0 +1,114 @@
+{
+  "total_resistors": 3,
+  "total_bands": 0,
+  "value_counts": {
+    "330k": 3
+  },
+  "colour_counts": {},
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        366,
+        285,
+        392,
+        355
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.6738,
+      "band_count": 0,
+      "bands": [],
+      "colour_counts": {},
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "crop_original",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 0,
+      "overlap_bands_after": 0,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": -0.0685
+      },
+      "warnings": []
+    },
+    {
+      "id": 2,
+      "bbox": [
+        184,
+        298,
+        209,
+        367
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.4303,
+      "band_count": 0,
+      "bands": [],
+      "colour_counts": {},
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "crop_original",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 0,
+      "overlap_bands_after": 0,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 0.5673
+      },
+      "warnings": []
+    },
+    {
+      "id": 3,
+      "bbox": [
+        414,
+        314,
+        446,
+        381
+      ],
+      "value_class": "330k",
+      "value_confidence": 0.3593,
+      "band_count": 0,
+      "bands": [],
+      "colour_counts": {},
+      "decoded": {
+        "status": "invalid_or_unsupported",
+        "decoded": null,
+        "candidates": []
+      },
+      "value_agrees": null,
+      "value_consistency": "uncertain",
+      "selected_method": "crop_original",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 0,
+      "overlap_bands_after": 0,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": -2.0
+      },
+      "warnings": []
+    }
+  ],
+  "timing_ms": {
+    "resistors": 354.33,
+    "total": 1940.24
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 3,
+    "resistor_boxes_kept": 3,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/resistor109_jpeg.rf.78cedd2c0957bb69a0c64eba0b1f8d77.jpg"
+}

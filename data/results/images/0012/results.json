@@ -1,0 +1,185 @@
+{
+  "total_resistors": 1,
+  "total_bands": 4,
+  "value_counts": {
+    "10k": 1
+  },
+  "colour_counts": {
+    "brown": 1,
+    "black": 1,
+    "orange": 1,
+    "gold": 1
+  },
+  "resistors": [
+    {
+      "id": 1,
+      "bbox": [
+        193,
+        255,
+        429,
+        354
+      ],
+      "value_class": "10k",
+      "value_confidence": 0.3278,
+      "band_count": 4,
+      "bands": [
+        {
+          "colour": "brown",
+          "confidence": 0.7449,
+          "bbox": [
+            240,
+            279,
+            268,
+            355
+          ],
+          "colour_audit": {
+            "cv_colour": "brown",
+            "status": "match",
+            "median_hsv": [
+              9.0,
+              125.0,
+              152.0
+            ],
+            "median_lab": [
+              122.0,
+              145.0,
+              151.0
+            ]
+          }
+        },
+        {
+          "colour": "black",
+          "confidence": 0.7962,
+          "bbox": [
+            277,
+            277,
+            307,
+            341
+          ],
+          "colour_audit": {
+            "cv_colour": "black",
+            "status": "match",
+            "median_hsv": [
+              11.0,
+              148.5,
+              51.0
+            ],
+            "median_lab": [
+              35.0,
+              136.0,
+              138.0
+            ]
+          }
+        },
+        {
+          "colour": "orange",
+          "confidence": 0.8212,
+          "bbox": [
+            325,
+            270,
+            350,
+            335
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "match",
+            "median_hsv": [
+              9.0,
+              160.0,
+              226.0
+            ],
+            "median_lab": [
+              162.0,
+              162.0,
+              168.0
+            ]
+          }
+        },
+        {
+          "colour": "gold",
+          "confidence": 0.678,
+          "bbox": [
+            376,
+            258,
+            408,
+            330
+          ],
+          "colour_audit": {
+            "cv_colour": "orange",
+            "status": "uncertain",
+            "median_hsv": [
+              17.0,
+              117.0,
+              176.0
+            ],
+            "median_lab": [
+              155.0,
+              135.0,
+              157.0
+            ]
+          }
+        }
+      ],
+      "colour_counts": {
+        "brown": 1,
+        "black": 1,
+        "orange": 1,
+        "gold": 1
+      },
+      "decoded": {
+        "status": "decoded",
+        "decoded": {
+          "ohms": 10000.0,
+          "tolerance_percent": 5,
+          "band_count": 4,
+          "reading_order": [
+            "brown",
+            "black",
+            "orange",
+            "gold"
+          ]
+        },
+        "candidates": [
+          {
+            "ohms": 10000.0,
+            "tolerance_percent": 5,
+            "band_count": 4,
+            "reading_order": [
+              "brown",
+              "black",
+              "orange",
+              "gold"
+            ]
+          }
+        ]
+      },
+      "value_agrees": true,
+      "value_consistency": "match",
+      "selected_method": "global",
+      "baseline_band_count": 0,
+      "overlap_bands_before": 4,
+      "overlap_bands_after": 4,
+      "candidate_scores": {
+        "crop_original": -2.0,
+        "global": 2.2141
+      },
+      "warnings": [
+        "Alternative selected by heuristic score; verify against ground truth"
+      ]
+    }
+  ],
+  "timing_ms": {
+    "resistors": 321.45,
+    "total": 1072.82
+  },
+  "algorithm": "v3.1",
+  "mode": "adaptive",
+  "overlap_diagnostics": {
+    "resistor_boxes_raw": 1,
+    "resistor_boxes_kept": 1,
+    "overlap_fix_enabled": false,
+    "resistor_class_agnostic_nms": true
+  },
+  "note": "No accuracy is claimed without manually annotated ground truth",
+  "image_id": "resistor/10k-ohm-resistor_9_jpg.rf.853be629959240024ac3dc8b94a865e6.jpg"
+}
