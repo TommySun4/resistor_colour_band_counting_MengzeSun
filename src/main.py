@@ -4,11 +4,13 @@ from collections import Counter
 import json
 import csv
 import re
+import argparse
 
 import cv2
 import numpy as np
 import torch
 from ultralytics import YOLO
+
 
 
 # ============================================
@@ -17,12 +19,48 @@ from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parent.parent
 
-RESISTOR_WEIGHT = ROOT / "models" / "resistor_best.pt"
-BAND_WEIGHT = ROOT / "models" / "colour_band_best.pt"
-IMAGE_PATH = ROOT / "data" / "images" / "test.jpg"
+parser = argparse.ArgumentParser(
+    description="Main resistor colour-band detection pipeline"
+)
 
-OUTPUT = ROOT / "outputs" / "optimization"
+parser.add_argument(
+    "--image",
+    type=Path,
+    default=ROOT / "data" / "images" / "test.jpg",
+    help="Input image path"
+)
+
+parser.add_argument(
+    "--output",
+    type=Path,
+    default=ROOT / "outputs" / "optimization",
+    help="Output directory"
+)
+parser.add_argument(
+    "--resistor-model",
+    type=Path,
+    default=ROOT / "models" / "resistor_best.pt",
+    help="Path to resistor detection weights"
+)
+
+parser.add_argument(
+    "--band-model",
+    type=Path,
+    default=ROOT / "models" / "colour_band_best.pt",
+    help="Path to colour-band detection weights"
+)
+args = parser.parse_args()
+
+def resolve_path(path):
+    path = Path(path).expanduser()
+    return path.resolve() if path.is_absolute() else (ROOT / path).resolve()
+
+IMAGE_PATH = resolve_path(args.image)
+OUTPUT = resolve_path(args.output)
 DEBUG = OUTPUT / "debug_crops"
+
+RESISTOR_WEIGHT = resolve_path(args.resistor_model)
+BAND_WEIGHT = resolve_path(args.band_model)
 
 OUTPUT.mkdir(parents=True, exist_ok=True)
 DEBUG.mkdir(parents=True, exist_ok=True)
@@ -33,14 +71,13 @@ DEVICE = (
     else "cpu"
 )
 
-# Baseline parameters
+# Keep the original Main parameters unchanged
 RESISTOR_CONF = 0.35
 RESISTOR_IOU = 0.40
 
 BAND_CONF = 0.10
 BAND_IOU = 0.30
 
-# Use 640 for final output; compare with 960 separately
 FINAL_BAND_SIZE = 640
 
 RESOLUTION_TESTS = [640, 960]
@@ -48,6 +85,10 @@ RESISTOR_CONF_TESTS = [0.25, 0.35, 0.45]
 RESISTOR_IOU_TESTS = [0.30, 0.45]
 
 print("Device:", DEVICE)
+print("Input:", IMAGE_PATH)
+print("Output:", OUTPUT)
+
+
 
 
 # ============================================
